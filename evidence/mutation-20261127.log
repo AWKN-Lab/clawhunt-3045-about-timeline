@@ -1,0 +1,7 @@
+PASS: A phase: AC3 tests pass unmutated (exit 0)
+PASS: A phase: AC2 tests pass unmutated (exit 0)
+PASS: B phase (sanitize=identity): AC3 tests fail (exit 1)
+PASS: B phase: failure is the script assertion
+PASS: B phase (no tabindex): AC2 tests fail (exit 1)
+PASS: C phase: full suite passes after restore (exit 0)
+MUTATION CHECK: PASS

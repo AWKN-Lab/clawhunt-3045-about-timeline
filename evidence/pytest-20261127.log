@@ -1,0 +1,23 @@
+✔ AC1 xs: timeline defaults to vertical column (1.620869ms)
+✔ AC1 lg: timeline is horizontal row with horizontal scroll (0.50716ms)
+✔ AC1 screenshots: 4 viewports exist, PNG width matches viewport (79.179407ms)
+✔ AC1 values grid: xs 1 col, sm 2 col, lg 3 col (0.609673ms)
+✔ AC1 CSS has no external URL (no CDN) (0.452328ms)
+✔ AC2 every timeline node is Tab-focusable in DOM order (307.605657ms)
+✔ AC2 aria-label reads year and title for every node (25.616773ms)
+✔ AC3 mock story contains an injected script tag before sanitizing (1.935159ms)
+✔ AC3 sanitized story has no script element in the DOM (95.236586ms)
+✔ AC3 sanitized story has no event-handler attributes or javascript: URLs (18.722893ms)
+✔ AC3 legitimate story content survives sanitizing (4.089287ms)
+✔ values: 6 cards rendered (170.079636ms)
+✔ logo wall: default grayscale, hover/focus restores color (0.698035ms)
+✔ logo wall: linked logos are anchors, unlinked logos are spans with no click handler (19.779436ms)
+✔ built page: revalidate=3600, CTA button, sanitized story, 5 timeline nodes (5.88669ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3291.837443
